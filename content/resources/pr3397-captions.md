@@ -2,7 +2,7 @@
 content_type: resource
 description: ''
 draft: false
-file: /ol-ocw-studio-app-local/courses/intro-quantum-compute/pr3397-captions.vtt
+file: /ol-ocw-studio-app-local/courses/phy431-intro-to-quantum-computing-spring-2025/pr3397-captions.vtt
 file_type: text/vtt
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 resourcetype: Other

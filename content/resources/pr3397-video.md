@@ -11,11 +11,11 @@ uid: 3387b64d-4ceb-419f-8c4d-17e44947c03d
 video_files:
   archive_url: ''
   video_captions_resources:
-  - file: /courses/intro-quantum-compute/pr3397-captions.vtt
+  - file: /courses/phy431-intro-to-quantum-computing-spring-2025/pr3397-captions.vtt
     language: en
   video_thumbnail_file: ''
   video_transcript_resources:
-  - file: /courses/intro-quantum-compute/pr3397-transcript.pdf
+  - file: /courses/phy431-intro-to-quantum-computing-spring-2025/pr3397-transcript.pdf
     language: en
 video_metadata:
   video_speakers: ''
